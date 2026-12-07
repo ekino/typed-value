@@ -14,7 +14,7 @@ kotlin {
   // Target platforms
   jvm { testRuns["test"].executionTask.configure { useJUnitPlatform() } }
 
-  js(IR) {
+  js {
     nodejs()
     browser { testTask { useMocha() } }
     binaries.library()
