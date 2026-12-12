@@ -24,7 +24,7 @@ kotlin {
     compilations["main"].packageJson {
       customField("name", "@ekino/typed-value")
       customField("description", "Type-safe entity identifiers for TypeScript")
-      customField("license", "Apache-2.0")
+      customField("license", "MIT")
     }
 
     compilations.all {
