@@ -50,7 +50,7 @@ allprojects {
             }
       }
       // Local development - ALWAYS use localVersion from gradle.properties
-      else -> project.findProperty("localVersion") as String? ?: "1.5.4-SNAPSHOT"
+      else -> project.findProperty("localVersion") as String? ?: "1.5.5-SNAPSHOT"
     }
 
   repositories { mavenCentral() }
