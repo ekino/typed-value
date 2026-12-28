@@ -5,7 +5,7 @@ springBoot = "4.2.1"
 springDependencyManagement = "1.1.7"
 jackson = "3.3.1"
 querydsl = "5.1.0"
-querydslFeign = "7.7"
+querydslFeign = "7.9"
 springDataElasticsearch = "6.2.1"
 
 # Testing
